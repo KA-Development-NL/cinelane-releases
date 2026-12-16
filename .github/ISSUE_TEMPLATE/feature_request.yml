@@ -1,0 +1,18 @@
+name: Idea / Idee
+description: Suggest an improvement or a new app for the catalog. / Stel een verbetering of nieuwe app voor.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / Je idee
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help? / Waarom helpt het?
+  - type: markdown
+    attributes:
+      value: |
+        CineLane only uses official Android and Android Auto features. Requests for workarounds (video while driving, mirroring, logging into streaming services) cannot be accepted. / CineLane gebruikt alleen officiële Android- en Android Auto-functies; verzoeken om omwegen kunnen niet worden aangenomen.

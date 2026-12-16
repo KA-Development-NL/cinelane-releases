@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security issue / Beveiligingsprobleem
+    url: https://github.com/KA-Development-NL/cinelane-releases/security/advisories/new
+    about: Report privately, not in a public issue. / Meld privé, niet in een openbaar issue.
+  - name: FAQ / Veelgestelde vragen
+    url: https://github.com/KA-Development-NL/cinelane-releases/blob/main/docs/legal/en/faq.md
+    about: Read the FAQ first. / Lees eerst de veelgestelde vragen.

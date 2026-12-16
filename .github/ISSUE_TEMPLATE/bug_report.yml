@@ -1,0 +1,52 @@
+name: Bug report / Foutmelding
+description: Something in CineLane does not work as expected. / Iets in CineLane werkt niet zoals verwacht.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not include passwords, account details or other personal data. / Zet geen wachtwoorden, accountgegevens of andere persoonsgegevens in je melding.
+  - type: input
+    id: version
+    attributes:
+      label: CineLane version / versie
+      description: Settings, bottom of the page / Instellingen, onderaan
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone and Android version / Telefoon en Android-versie
+      placeholder: "Pixel 8, Android 16"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / Onderdeel
+      options:
+        - My apps / Mijn apps
+        - Media / player
+        - Android Auto
+        - Jellyfin
+        - Settings, backup / Instellingen, back-up
+        - Other / Anders
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened and how to reproduce / Wat gebeurde er en hoe reproduceer je het
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect? / Wat verwachtte je?
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics report (optional) / Diagnoserapport (optioneel)
+      description: Settings → Diagnostics report. Read it before pasting. / Instellingen → Diagnoserapport. Lees het voordat je het plakt.
+      render: text
