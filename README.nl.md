@@ -2,7 +2,7 @@
 
 <p align="center"><b>Entertainment, reimagined.</b><br>Je streamingapps en je eigen media op één rustige plek — met veilige audio in Android Auto.</p>
 
-<p align="center"><a href="README.md">English</a> · <a href="docs/INSTALL.nl.md">Installeren</a> · <a href="docs/legal/nl/faq.md">Veelgestelde vragen</a> · <a href="docs/COMPATIBILITY.md">Compatibiliteit</a> · <a href="SUPPORT.md">Support</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="docs/INSTALL.nl.md">Installeren</a> · <a href="docs/legal/nl/faq.md">Veelgestelde vragen</a> · <a href="docs/COMPATIBILITY.md">Compatibiliteit</a> · <a href="SUPPORT.md">Support</a> · <a href="https://ka-development-nl.github.io/cinelane-releases/nl/">Website</a></p>
 
 ---
 

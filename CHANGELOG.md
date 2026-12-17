@@ -7,8 +7,9 @@ All notable changes to CineLane. Format: [Keep a Changelog](https://keepachangel
 First release.
 
 ### Added
-- **My apps**: automatic detection of 37 well-known entertainment apps (video, TV, sports, music, audiobooks, media servers, players)
-  through Android package visibility; add any launcher app manually; favourites, own order, rename, hide, remove with undo;
+- **My apps**: automatic detection of 104 well-known entertainment apps from around the world (video, TV, sports, music, radio and podcasts,
+  audiobooks, media servers, players) through Android package visibility; suggestions for other media apps from what they declare
+  about themselves, never added without you; add any launcher app manually; favourites, own order, rename, hide, remove with undo;
   search, category filters, sorting, recently opened; launcher shortcuts for favourites.
 - **Smart Launch**: opens apps with their own login and protection; clear messages when an app is missing, disabled or cannot be opened.
 - **Media**: add your own audio and video through the system file picker (persistent, revocable access); Jellyfin server

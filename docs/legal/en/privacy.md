@@ -16,7 +16,7 @@ None of this is sent to KA Development or anyone else.
 
 ## Recognising installed apps
 
-To show your streaming apps, CineLane asks Android whether a fixed list of known entertainment apps is installed, and reads their name, icon, version and whether they declare Android Auto support. When you add an app by hand, CineLane shows the apps that can be opened from your home screen so you can pick one. This list is read on your phone only. It is never stored in full, never uploaded and never shared. CineLane does not use the "all installed packages" permission.
+To show your streaming apps, CineLane asks Android whether a fixed list of known entertainment apps is installed, and reads their name, icon, version and whether they declare Android Auto support. To suggest media apps that are not on that list, CineLane also asks Android which apps declare that they are a TV app, offer a media library or open video or audio files, and looks at the category those apps give themselves. Such a suggestion is only added when you tap it. Known apps from the list are added automatically, unless you turn that off in Settings. When you add an app by hand, CineLane shows the apps that can be opened from your home screen so you can pick one. These lists are read on your phone only. They are never stored in full, never uploaded and never shared. CineLane does not use the "all installed packages" permission.
 
 ## Internet use
 

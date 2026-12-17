@@ -16,7 +16,7 @@ Niets hiervan wordt naar KA Development of iemand anders gestuurd.
 
 ## Geïnstalleerde apps herkennen
 
-Om je streamingapps te tonen, vraagt CineLane aan Android of een vaste lijst bekende entertainment-apps is geïnstalleerd, en leest het hun naam, icoon, versie en of ze Android Auto-ondersteuning aangeven. Voeg je zelf een app toe, dan toont CineLane de apps die je vanaf je startscherm kunt openen, zodat je er een kunt kiezen. Die lijst wordt alleen op je telefoon gelezen, nooit volledig opgeslagen, nooit geüpload en nooit gedeeld. CineLane gebruikt de machtiging voor "alle geïnstalleerde pakketten" niet.
+Om je streamingapps te tonen, vraagt CineLane aan Android of een vaste lijst bekende entertainment-apps is geïnstalleerd, en leest het hun naam, icoon, versie en of ze Android Auto-ondersteuning aangeven. Om media-apps voor te stellen die niet op die lijst staan, vraagt CineLane Android ook welke apps aangeven dat ze een tv-app zijn, een mediabibliotheek aanbieden of video- of audiobestanden openen, en kijkt het naar de categorie die die apps zichzelf geven. Zo'n voorstel wordt pas toegevoegd als jij erop tikt. Bekende apps van de lijst worden automatisch toegevoegd, tenzij je dat in Instellingen uitzet. Voeg je zelf een app toe, dan toont CineLane de apps die je vanaf je startscherm kunt openen, zodat je er een kunt kiezen. Deze lijsten worden alleen op je telefoon gelezen, nooit volledig opgeslagen, nooit geüpload en nooit gedeeld. CineLane gebruikt de machtiging voor "alle geïnstalleerde pakketten" niet.
 
 ## Internetgebruik
 
