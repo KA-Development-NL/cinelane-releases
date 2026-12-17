@@ -12,9 +12,11 @@ First release.
   search, category filters, sorting, recently opened; launcher shortcuts for favourites.
 - **Smart Launch**: opens apps with their own login and protection; clear messages when an app is missing, disabled or cannot be opened.
 - **Media**: add your own audio and video through the system file picker (persistent, revocable access); Jellyfin server
-  with Quick Connect or password (token encrypted with Android Keystore); audio player with seek, −10 s / +30 s; video player.
+  with Quick Connect or password (token encrypted with Android Keystore); audio player with seek, −10 s / +30 s.
 - **Android Auto**: official media app with *Continue*, *Favourites*, *Audio* and *Jellyfin* tabs, search and voice search,
   system and steering-wheel controls. Never autoplays; video never appears on a car screen.
+- **Voice search on the phone**: "play … on CineLane" through the Assistant plays your own matching audio.
+- **Video player**: full screen in landscape.
 - **Car safety**: passenger confirmation before video on the phone while a car is connected; video pauses when a car connects.
 - **Compatibility centre** with honest statuses (*Proven, Limited, Not supported, Not tested, Future rollout*) per app.
 - **Settings**: theme (system/dark/light), language (system/English/Dutch), reduce motion, start screen, history,

@@ -20,7 +20,7 @@ Status of CineLane 1.0.0 (catalog of known apps verified on Google Play: 2026-12
 | Open an app from a tile | Proven | Not supported (Android Auto does not allow it) | Automated device test |
 | Own audio playback + system media controls | Proven | Limited — not yet tested in a car or Desktop Head Unit | Manual and automated tests on an emulator |
 | Media library browse and search (the interface Android Auto uses) | Proven | Not tested in a real head unit | Automated media-session tests |
-| Voice search "play … on CineLane" | Not tested | Not tested | Implemented; needs a car / head unit test |
+| Voice search "play … on CineLane" | Proven on the phone (emulator) | Not tested | Phone tested; car needs a head unit test |
 | Own video | Proven (phone only) | Not supported (blocked by design) | Automated tests |
 | Video on the car screen while parked | — | Future rollout | Google partner program only |
 | Jellyfin (Quick Connect / password) | Not tested against a live server | Not tested | Implemented |
