@@ -129,24 +129,6 @@
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
     document.querySelectorAll('[data-reveal], [data-cockpit]').forEach(function (el) { io.observe(el); });
 
-    // Stats count up once when they come into view. The final number is already in the HTML.
-    var counter = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        counter.unobserve(e.target);
-        var el = e.target, to = parseInt(el.getAttribute('data-count-to'), 10), start = null;
-        if (!(to > 0)) return;
-        var step = function (ts) {
-          if (start === null) start = ts;
-          var p = Math.min(1, (ts - start) / 1400);
-          el.textContent = String(Math.round(to * (1 - Math.pow(1 - p, 3))));
-          if (p < 1) requestAnimationFrame(step);
-        };
-        el.textContent = '0';
-        requestAnimationFrame(step);
-      });
-    }, { threshold: 0.6 });
-    document.querySelectorAll('[data-count-to]').forEach(function (el) { counter.observe(el); });
   }
 
   // Cockpit: subtle depth on pointer move, and no animation work while it is off screen.
