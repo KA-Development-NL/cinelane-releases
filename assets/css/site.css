@@ -230,7 +230,7 @@ main > section + section { border-top: 1px solid var(--line-soft); }
 .marquee-track.reverse { animation-direction: reverse; animation-duration: 95s; }
 .marquee:hover .marquee-track { animation-play-state: paused; }
 .marquee-row { display: flex; gap: 0.75rem; list-style: none; margin: 0; padding: 0 0.75rem 0 0; }
-.marquee-row li { white-space: nowrap; padding: 0.55rem 1.1rem; border: 1px solid var(--line); border-radius: 999px; color: var(--text-2); font-weight: 500; background: var(--bg-2); }
+.marquee-row li { display: inline-flex; align-items: center; gap: 0.6rem; white-space: nowrap; padding: 0.4rem 1.05rem 0.4rem 0.45rem; border: 1px solid var(--line); border-radius: 999px; color: var(--text-2); font-weight: 500; background: var(--bg-2); }
 @keyframes marquee { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) {
   .marquee { mask-image: none; -webkit-mask-image: none; }
@@ -382,8 +382,8 @@ main > section + section { border-top: 1px solid var(--line-soft); }
 .app-cat { padding-block: 1.5rem; border-top: 0 !important; }
 .app-cat h2 { font-size: 1.35rem; letter-spacing: -0.015em; color: var(--text-2); }
 .app-grid { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0.6rem; }
-.app-card { display: grid; grid-template-columns: 2.5rem 1fr; grid-template-rows: auto auto auto; column-gap: 0.85rem; padding: 0.9rem 1rem; border-radius: 16px; background: var(--panel); border: 1px solid var(--line-soft); }
-.app-initial { grid-row: span 3; width: 2.5rem; height: 2.5rem; border-radius: 12px; display: grid; place-items: center; background: var(--panel-2); color: var(--accent); font-weight: 700; }
+.app-card { display: grid; grid-template-columns: 3rem 1fr; transition: transform 0.35s var(--ease-out), border-color 0.3s, box-shadow 0.35s; grid-template-rows: auto auto auto; column-gap: 0.85rem; padding: 0.9rem 1rem; border-radius: 16px; background: var(--panel); border: 1px solid var(--line-soft); }
+.app-icon { grid-row: span 3; width: 3rem; height: 3rem; border-radius: 13px; box-shadow: 0 6px 16px -8px rgb(0 0 0 / 0.55), 0 0 0 1px rgb(255 255 255 / 0.04); }
 .app-name { font-weight: 600; line-height: 1.3; }
 .app-meta { color: var(--text-3); font-size: 0.85rem; }
 .app-pkg { color: var(--text-3); font-size: 0.74rem; word-break: break-all; margin-top: 0.25rem; }
@@ -494,7 +494,7 @@ main > .wrap > section.feature-group { padding-block: clamp(2rem, 4vw, 3rem) 0; 
   .count { margin-left: 0; }
   .app-grid { grid-template-columns: 1fr 1fr; gap: 0.5rem; }
   .app-card { grid-template-columns: 1fr; padding: 0.75rem; }
-  .app-initial { grid-row: auto; width: 2rem; height: 2rem; border-radius: 10px; margin-bottom: 0.5rem; font-size: 0.9rem; }
+  .app-icon { grid-row: auto; width: 2.6rem; height: 2.6rem; border-radius: 11px; margin-bottom: 0.55rem; }
   .app-name { font-size: 0.95rem; }
   .app-pkg { font-size: 0.68rem; }
 }
@@ -629,3 +629,24 @@ main > .wrap > section.feature-group { padding-block: clamp(2rem, 4vw, 3rem) 0; 
   .hero .display { font-size: clamp(2.5rem, 1rem + 8vw, 3.2rem); }
   .hero-copy .lead { font-size: 1.05rem; }
 }
+
+/* Real app tiles (Simple Icons brand marks or monograms) */
+.chip-icon { width: 1.9rem; height: 1.9rem; border-radius: 9px; flex: none; }
+.app-card:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--accent) 35%, var(--line)); box-shadow: 0 14px 30px -18px rgb(0 0 0 / 0.6); }
+.app-cell { display: flex; align-items: center; gap: 0.75rem; }
+.cell-icon { width: 2.1rem; height: 2.1rem; border-radius: 9px; flex: none; }
+.logos-note { color: var(--text-3); font-size: 0.82rem; max-width: 60em; margin-top: 1rem; }
+@media (prefers-reduced-motion: reduce) { .app-card, .app-card:hover { transition: none; transform: none; } }
+
+/* Stats band under the cockpit */
+.stats { list-style: none; margin: 0 auto; padding: 0 0 clamp(2.5rem, 6vw, 4.5rem); display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; max-width: 1040px; }
+.stat { position: relative; padding: 1.35rem 1.25rem 1.3rem; text-align: center; border-radius: var(--radius); border: 1px solid var(--line-soft); background: linear-gradient(180deg, color-mix(in srgb, var(--panel) 85%, transparent), transparent); }
+.stat::before { content: ""; position: absolute; inset: 0 22% auto; height: 1px; background: linear-gradient(90deg, transparent, var(--accent), transparent); opacity: 0.55; }
+.stat-value { display: block; font-size: clamp(2.2rem, 1.6rem + 1.8vw, 3.1rem); font-weight: 700; letter-spacing: -0.04em; line-height: 1; color: var(--text); font-variant-numeric: tabular-nums; }
+.stat-suffix { color: var(--accent); margin-left: 0.04em; }
+.stat-label { display: block; margin-top: 0.55rem; color: var(--text-2); font-size: 0.92rem; line-height: 1.35; }
+@media (max-width: 760px) { .stats { grid-template-columns: 1fr 1fr; gap: 0.75rem; } .stat { padding: 1.1rem 0.9rem; } }
+.cockpit-caption { padding-bottom: 2rem; }
+/* Bigger tiles in the app marquee */
+.recognises .chip-icon { width: 2.25rem; height: 2.25rem; border-radius: 10px; }
+.recognises .marquee-row li { padding: 0.45rem 1.15rem 0.45rem 0.5rem; font-size: 1.02rem; }
