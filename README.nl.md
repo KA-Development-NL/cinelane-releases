@@ -17,8 +17,8 @@ CineLane is een gratis Android-app van **KA Development**. Geen account, geen ad
 
 ## Wat CineLane doet
 
-- **Je apps met één tik.** Herkent bekende streaming-, tv-, sport- en muziekapps op je telefoon (Netflix, Disney+, HBO Max, Prime Video, Videoland, NPO Start, KPN TV+, Viaplay, F1 TV, YouTube, Spotify, Plex, Jellyfin, Kodi, VLC en meer) en opent ze direct. Favorieten, eigen volgorde, zoeken, filters en snelkoppelingen op je startscherm.
-- **Je eigen media.** Speel audio- en videobestanden die jij kiest, of koppel je eigen Jellyfin-server.
+- **Je apps met één tik.** Herkent bekende streaming-, tv-, sport- en muziekapps op je telefoon (Netflix, Disney+, HBO Max, Prime Video, Videoland, NPO Start, KPN TV+, Viaplay, F1 TV, YouTube, Spotify, Plex, Jellyfin, Kodi, VLC en meer) en opent ze direct. Favorieten, eigen volgorde, zoeken, filters, snelkoppelingen en een favorietenwidget op je startscherm.
+- **Je eigen media.** Speel audio- en videobestanden die jij kiest, of koppel je eigen Jellyfin-server. Zeg "speel … op CineLane" om je eigen muziek met je stem te starten.
 - **Veilig in de auto.** Je eigen audio verschijnt in Android Auto met stuur- en spraakbediening. CineLane start nooit vanzelf en toont nooit video op een scherm dat de bestuurder kan zien.
 - **Eerlijke compatibiliteit.** Een compatibiliteitscentrum legt per app uit wat Android en Android Auto op *jouw* telefoon toestaan.
 - **Privé vanaf het begin.** Instellingen blijven op je telefoon. CineLane vraagt nooit om streamingwachtwoorden.

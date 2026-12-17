@@ -27,6 +27,8 @@ CineLane uses the internet only in these cases, and only when you start them:
 
 Opening a streaming app happens on your phone and is handled entirely by that app.
 
+If you installed CineLane from Google Play, CineLane asks the Play Store app on your phone, when you open CineLane, whether a newer version exists. Downloading it starts only when you tap the update in Settings and is handled by Google Play under Google's own privacy policy; CineLane adds no data of its own.
+
 ## What CineLane never does
 
 - It never asks for passwords of Netflix, Disney+, HBO Max, KPN or other streaming services, and never reads or copies their sessions.

@@ -17,10 +17,12 @@ First release.
   system and steering-wheel controls. Never autoplays; video never appears on a car screen.
 - **Voice search on the phone**: "play … on CineLane" through the Assistant plays your own matching audio.
 - **Video player**: full screen in landscape.
+- **Home-screen widget** with your favourite apps (light and dark, resizable); it follows your favourites right away and never refreshes on a timer.
 - **Car safety**: passenger confirmation before video on the phone while a car is connected; video pauses when a car connects.
 - **Compatibility centre** with honest statuses (*Proven, Limited, Not supported, Not tested, Future rollout*) per app.
 - **Settings**: theme (system/dark/light), language (system/English/Dutch), reduce motion, start screen, history,
-  backup & restore (validated, no secrets), reset, erase all data, opt-in update check via public GitHub releases.
+  backup & restore (validated, no secrets), reset, erase all data, opt-in update check via public GitHub releases; copies installed from Google Play
+  use Google Play's own in-app update.
 - **Diagnostics report**: created on the phone, sanitised (no passwords, tokens, addresses, file names or location), shared only by the user.
 - Onboarding with privacy summary and required acceptance of terms and safety notice; draft legal texts in English and Dutch.
 - Branding: mark, wordmark, adaptive and monochrome launcher icon, splash screen, Play graphics.

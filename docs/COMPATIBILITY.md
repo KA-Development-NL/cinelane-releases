@@ -23,7 +23,8 @@ Status of CineLane 1.0.0 (catalog of known apps verified on Google Play: 2026-12
 | Voice search "play … on CineLane" | Proven on the phone (emulator) | Not tested | Phone tested; car needs a head unit test |
 | Own video | Proven (phone only) | Not supported (blocked by design) | Automated tests |
 | Video on the car screen while parked | — | Future rollout | Google partner program only |
-| Jellyfin (Quick Connect / password) | Not tested against a live server | Not tested | Implemented |
+| Jellyfin (Quick Connect / password) | Proven against a Jellyfin 12.4 test server (emulator) | Not tested | Sign-in both ways, streaming, disconnect, offline server message tested |
+| Home-screen widget (favourites) | Proven (emulator, Android 9 and 17) | — | Placed, opens the app, follows favourite changes |
 | Plex, Kodi, VLC | Opens the app | Depends on the app | — |
 | Reconnect: restore place, never autoplay | Proven (automated) | Not tested in a car | Automated tests |
 

@@ -18,6 +18,9 @@ Nooit. CineLane opent de originele app, die zijn eigen login gebruikt.
 ## Er ontbreekt een app.
 Tik in Mijn apps op App toevoegen om elke geïnstalleerde app toe te voegen. CineLane herkent een groeiende lijst bekende entertainment-apps vanzelf.
 
+## Hoe zet ik mijn favorieten op het startscherm?
+Houd een lege plek op het startscherm ingedrukt, kies Widgets en sleep *CineLane-favorieten* naar het scherm. Je ziet de apps die je als favoriet hebt gemarkeerd, in je eigen volgorde, en de widget werkt zichzelf bij.
+
 ## Bij een mediabestand staat "Geen toegang meer".
 Het bestand is verplaatst of verwijderd, of de toegang is ingetrokken. Verwijder het en voeg het opnieuw toe.
 

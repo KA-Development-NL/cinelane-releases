@@ -17,8 +17,8 @@ CineLane is a free Android app by **KA Development**. No account, no ads, no tra
 
 ## What CineLane does
 
-- **Your apps, one tap away.** Recognises well-known streaming, TV, sports and music apps on your phone (Netflix, Disney+, HBO Max, Prime Video, Videoland, NPO Start, KPN TV+, Viaplay, F1 TV, YouTube, Spotify, Plex, Jellyfin, Kodi, VLC and more) and opens them directly. Favourites, your own order, search, filters and home-screen shortcuts.
-- **Your own media.** Play audio and video files you pick, or connect your own Jellyfin server.
+- **Your apps, one tap away.** Recognises well-known streaming, TV, sports and music apps on your phone (Netflix, Disney+, HBO Max, Prime Video, Videoland, NPO Start, KPN TV+, Viaplay, F1 TV, YouTube, Spotify, Plex, Jellyfin, Kodi, VLC and more) and opens them directly. Favourites, your own order, search, filters, home-screen shortcuts and a favourites widget.
+- **Your own media.** Play audio and video files you pick, or connect your own Jellyfin server. Say "play … on CineLane" to start your own music by voice.
 - **Safe in the car.** Your own audio appears in Android Auto with steering-wheel and voice controls. CineLane never starts playing by itself and never shows video on a screen the driver can see.
 - **Honest compatibility.** A compatibility centre explains per app what Android and Android Auto allow on *your* phone.
 - **Private by design.** Settings stay on your phone. CineLane never asks for streaming passwords.

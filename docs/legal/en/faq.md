@@ -18,6 +18,9 @@ Never. CineLane opens the original app, which uses its own login.
 ## An app is missing.
 Tap Add app in My apps to add any installed app. CineLane recognises a growing list of known entertainment apps automatically.
 
+## How do I put my favourites on the home screen?
+Touch and hold an empty spot on the home screen, choose Widgets and drag *CineLane favourites* to the screen. It shows the apps you marked as favourite, in your own order, and updates by itself.
+
 ## A media file says "No access any more".
 The file was moved or deleted, or access was revoked. Remove it and add it again.
 
