@@ -511,7 +511,7 @@ main > .wrap > section.feature-group { padding-block: clamp(2rem, 4vw, 3rem) 0; 
 .cockpit-wrap { margin: clamp(2rem, 5vw, 3.5rem) 0 0; position: relative; overflow: hidden; }
 .cockpit-wrap::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 22%; background: linear-gradient(var(--bg), transparent); z-index: 1; pointer-events: none; }
 .cockpit {
-  position: relative; aspect-ratio: 1600 / 710; width: max(100%, 780px); max-width: 1680px; margin-inline: auto; left: 50%; transform: translateX(-50%);
+  position: relative; aspect-ratio: 1600 / 710; width: max(100%, 780px); max-width: 1680px; margin: 0; left: 50%; transform: translateX(-50%);
   container-type: inline-size; isolation: isolate; color: #e7ebf2;
   -webkit-mask-image: linear-gradient(to bottom, #000 93%, transparent); mask-image: linear-gradient(to bottom, #000 93%, transparent);
 }
@@ -541,7 +541,7 @@ main > .wrap > section.feature-group { padding-block: clamp(2rem, 4vw, 3rem) 0; 
 .cockpit.paused * { animation-play-state: paused !important; }
 
 /* The centre display: an Android Auto style media screen, sized with the scene (cqw). */
-.cockpit-screen { position: absolute; left: 34.7%; top: 52.9%; width: 30.6%; height: 38.76%; border-radius: 1.1cqw; overflow: hidden; font-size: 0.84cqw; background: #070a11; box-shadow: 0 0 3cqw rgba(147, 189, 255, 0.16); }
+.cockpit-screen { position: absolute; left: 34.7%; top: 52.9%; width: 30.6%; height: 38.76%; transform: translate(calc(var(--px, 0) * 0.3125cqw), calc(var(--py, 0) * 0.1875cqw)); transition: transform 0.6s var(--ease-out); border-radius: 1.1cqw; overflow: hidden; font-size: 0.84cqw; background: #070a11; box-shadow: 0 0 3cqw rgba(147, 189, 255, 0.16); }
 .aa { display: grid; grid-template-columns: 3.4em 1fr; height: 100%; }
 .aa-rail { background: #0c111b; display: flex; flex-direction: column; align-items: center; gap: 0.9em; padding: 1em 0 0.8em; }
 .aa-rail span:not(.aa-clock) { width: 1.7em; height: 1.7em; border-radius: 0.5em; background: #1a2333; }
@@ -650,3 +650,13 @@ main > .wrap > section.feature-group { padding-block: clamp(2rem, 4vw, 3rem) 0; 
 /* Bigger tiles in the app marquee */
 .recognises .chip-icon { width: 2.25rem; height: 2.25rem; border-radius: 10px; }
 .recognises .marquee-row li { padding: 0.45rem 1.15rem 0.45rem 0.5rem; font-size: 1.02rem; }
+img.app-icon, img.chip-icon, img.cell-icon { object-fit: cover; background: #fff; }
+/* Wider than the scene (1680px): let its sides fade into the page instead of ending in a hard edge. */
+@media (min-width: 1700px) {
+  .cockpit {
+    -webkit-mask-image: linear-gradient(to bottom, #000 93%, transparent), linear-gradient(to right, transparent, #000 9%, #000 91%, transparent);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(to bottom, #000 93%, transparent), linear-gradient(to right, transparent, #000 9%, #000 91%, transparent);
+    mask-composite: intersect;
+  }
+}
