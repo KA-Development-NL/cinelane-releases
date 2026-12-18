@@ -2,6 +2,28 @@
 
 All notable changes to CineLane. Format: [Keep a Changelog](https://keepachangelog.com/), versions: [SemVer](https://semver.org/).
 
+## [2.0.0] — in development (not available yet)
+
+"Made for the car".
+
+### Added
+- Car tabs rebuilt around driving: *Continue* (Trip mix + everything you were halfway through), *Radio*, *Podcasts* (news first), *Library*.
+- Radio: 38 curated Dutch and Flemish stations (HTTPS streams, highest available bitrate), grouped by genre, favourites, voice search.
+- Podcasts and news: follow podcasts (search through the public Apple Podcasts directory), pick a news source (BNR, NRC, NOS, VRT NWS or none);
+  feeds refresh every 4 hours; offline episodes over Wi-Fi only (switchable); 30-second skips and playback speed for spoken audio.
+- Trip mix of 20, 40 or 60 minutes.
+- Keep watching as audio: a video started on the phone continues in the car as sound only.
+- Navidrome / Subsonic music server: password encrypted with the Android Keystore, salted one-time tokens per request.
+- Cars with Google built-in (Android Automotive OS): video on the car screen only while the car's own driving restrictions allow it,
+  and on passenger displays the car reports; when the car revokes video, playback continues as sound or pauses (your choice).
+
+### Changed
+- Privacy policy and safety text version 2 will ship with 2.0 (new network contacts: broadcasters, podcast publishers,
+  Apple Podcasts search, your own music server). The texts in `docs/legal` describe 1.0.0 until 2.0 is released.
+
+### Not included
+- Video in Android Auto while driving, for anyone. Plex. Audiobook chapters.
+
 ## [1.0.0] — 2026-12-16 (not yet published)
 
 First release.

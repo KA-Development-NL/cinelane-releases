@@ -29,6 +29,20 @@ CineLane is een gratis Android-app van **KA Development**. Geen account, geen ad
 Android Auto laat een app geen andere app op het autoscherm openen, en video tijdens parkeren is alleen beschikbaar voor geselecteerde partnerapps.
 CineLane houdt zich aan die regels — geen omwegen, geen schermspiegeling, geen DRM-trucs. Zie de [veelgestelde vragen](docs/legal/nl/faq.md).
 
+## Op komst: CineLane 2.0, gemaakt voor de auto
+
+*In ontwikkeling, nog niet beschikbaar.* Gebouwd en getest op emulators; een test in een echte auto volgt vóór de release.
+
+- Autotabbladen **Verder** (met Tripmix), **Radio**, **Podcasts** (nieuws bovenaan) en **Bibliotheek**.
+- **Radio**: 38 Nederlandse en Vlaamse zenders per genre, favorieten, zoeken met spraak.
+- **Podcasts en nieuws**: volg podcasts, kies een nieuwsbron (BNR, NRC, NOS of VRT NWS); offline afleveringen alleen via wifi; 30 seconden springen en afspeelsnelheid.
+- **Tripmix**: een mix van 20, 40 of 60 minuten met nieuws, waar je gebleven was, nieuwe afleveringen, je muziek en een radiozender.
+- **Kijk verder als audio**: een video die je op je telefoon begon, gaat in de auto verder als geluid.
+- **Je eigen Navidrome- of Subsonic-muziekserver**, wachtwoord versleuteld op de telefoon.
+- **Auto's met Google ingebouwd**: video op het autoscherm alleen zolang de auto dat zelf toestaat (normaal geparkeerd).
+
+Video in Android Auto tijdens het rijden komt er niet, ook niet voor passagiers: dat staat Google niet toe en CineLane omzeilt dat nooit.
+
 ## Downloaden
 
 **De eerste openbare versie (1.0.0) wordt voorbereid.** Die verschijnt onder [Releases](../../releases), samen met een bestand `SHA256SUMS.txt`.
