@@ -45,7 +45,7 @@ Video in Android Auto while driving is not coming, not even for passengers: Goog
 
 ## Download
 
-**The first public release (1.0.0) is being prepared.** It will appear under [Releases](../../releases) together with a `SHA256SUMS.txt` file.
+**CineLane 1.0.0 is out.** Download `CineLane-1.0.0.apk` and `SHA256SUMS.txt` from [Releases](../../releases/latest).
 Installation and verification: [docs/INSTALL.md](docs/INSTALL.md). A Google Play release is planned.
 
 Requirements: Android 9 or newer. Android Auto: phone with Android Auto, car or head unit with Android Auto.

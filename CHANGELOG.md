@@ -24,9 +24,9 @@ All notable changes to CineLane. Format: [Keep a Changelog](https://keepachangel
 ### Not included
 - Video in Android Auto while driving, for anyone. Plex. Audiobook chapters.
 
-## [1.0.0] — 2026-12-16 (not yet published)
+## [1.0.0] — 2026-12-19
 
-First release.
+First release, published on GitHub on 19 December 2026 (built from release candidate `v1.0.0-rc.4`).
 
 ### Added
 - **My apps**: automatic detection of 104 well-known entertainment apps from around the world (video, TV, sports, music, radio and podcasts,

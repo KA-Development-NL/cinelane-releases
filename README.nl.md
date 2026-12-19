@@ -45,7 +45,7 @@ Video in Android Auto tijdens het rijden komt er niet, ook niet voor passagiers:
 
 ## Downloaden
 
-**De eerste openbare versie (1.0.0) wordt voorbereid.** Die verschijnt onder [Releases](../../releases), samen met een bestand `SHA256SUMS.txt`.
+**CineLane 1.0.0 is uit.** Download `CineLane-1.0.0.apk` en `SHA256SUMS.txt` via [Releases](../../releases/latest).
 Installeren en controleren: [docs/INSTALL.nl.md](docs/INSTALL.nl.md). Een release in Google Play staat gepland.
 
 Vereisten: Android 9 of nieuwer. Android Auto: telefoon met Android Auto, auto of head-unit met Android Auto.
